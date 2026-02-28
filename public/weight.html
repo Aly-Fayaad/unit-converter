@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .main{ 
+            text-align: center;
+        }
+        a{
+            margin-right: 15px ;
+        }
+        form{
+            display: flex;
+            margin-top: 30px;
+            flex-direction: column;
+            justify-content: center; /* Horizontal center */
+            align-items:center;     /* Vertical center */
+            
+            /* text-align: center; */
+        }
+    </style>
+</head>
+<body>
+    <h1><b> weight converter </b></h1>
+    <div class="main">    
+        <a href="./length.html">length</a>
+        <a href="./weight.html">weight</a>
+        <a href="./temprature.html">temprature</a>
+    </div>
+
+
+        <form action="convert-weight" method="post">
+        <label for="weight">Enter the weight to convert</label>
+       
+        <input type="number" name="weight" id="weight">
+       
+        <label for="from">unit to convert from:</label>
+       
+        <select name="from" id="from" multiple>
+            <option value="milligram">milligram</option>
+            <option value="gram">gram</option>
+            <option value="kilogram">kilogram</option>
+            <option value="ounce">ounce</option>
+            <option value="pound">pound</option>
+
+        </select>
+       
+        <label for="to">unit to convert to:</label>
+       
+        <select name="to" id="to" multiple>
+            <option value="milligram">milligram</option>
+            <option value="gram">gram</option>
+            <option value="kilogram">kilogram</option>
+            <option value="ounce">ounce</option>
+            <option value="pound">pound</option>
+        </select>
+       
+        <button type="submit">convert</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        .main{ 
+            text-align: center;
+        }
+        a{
+            margin-right: 15px ;
+        }
+        form{
+            display: flex;
+            margin-top: 30px;
+            flex-direction: column;
+            justify-content: center; /* Horizontal center */
+            align-items:center;     /* Vertical center */
+            
+            /* text-align: center; */
+        }
+    </style>
+</head>
+<body>
+    <h1><b> temprature converter </b></h1>
+    <div class="main">    
+        <a href="./length.html">length</a>
+        <a href="./weight.html">weight</a>
+        <a href="./temprature.html">temprature</a>
+    </div>
+
+    <form action="convert-temprature" method="post">
+        <label for="temp">Enter the temprature to convert</label>
+       
+        <input type="number" name="temp" id="temp">
+       
+        <label for="from">unit to convert from:</label>
+       
+        <select name="from" id="from" multiple>
+            <option value="celsius">celsius</option>
+            <option value="fahrenheit">fahrenheit</option>
+            <option value="kelvin">kelvin</option>
+    
+
+        </select>
+       
+        <label for="to">unit to convert to:</label>
+       
+        <select name="to" id="to" multiple>
+            <option value="celsius">celsius</option>
+            <option value="fahrenheit">fahrenheit</option>
+            <option value="kelvin">kelvin</option>
+        </select>
+       
+        <button type="submit">convert</button>
+    </form>
+
+
+    
+</body>
+</html>
